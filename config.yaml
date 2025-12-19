@@ -1,0 +1,14 @@
+tools:
+  fastqc: "fastqc"
+  bwa: "bwa-mem2"
+  samtools: "samtools"
+  gatk: "gatk"
+  vep: "vep"
+
+resources:
+  reference_fasta: "/path/to/reference.fasta"
+  dbsnp: "/path/to/dbsnp.vcf.gz"
+  known_indels: "/path/to/known_indels.vcf.gz"
+  vep_cache: "/path/to/vep_cache"
+
+output_dir: "./results"

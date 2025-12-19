@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Project Specific
+results/
+*.log
+.DS_Store
